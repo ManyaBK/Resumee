@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resume - Manya B K</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f3f4f6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 24px 28px 32px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      border: none;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      background: #111827;
+      color: #f9fafb;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .header {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+
+    .photo-wrapper {
+      width: 140px;
+      height: 160px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid #d1d5db;
+      flex-shrink: 0;
+    }
+
+    .photo-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .info {
+      flex: 1;
+    }
+
+    .name {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 4px;
+    }
+
+    .role {
+      font-size: 1rem;
+      color: #4b5563;
+      margin-bottom: 12px;
+    }
+
+    .contact {
+      font-size: 0.9rem;
+      color: #374151;
+      line-height: 1.5;
+    }
+
+    .contact span {
+      margin-right: 12px;
+      display: inline-block;
+    }
+
+    .contact a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .section-divider {
+      width: 40px;
+      height: 3px;
+      border-radius: 999px;
+      background: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .section-content {
+      font-size: 0.95rem;
+      color: #374151;
+      line-height: 1.5;
+    }
+
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1.6fr 1.2fr;
+      gap: 24px;
+      margin-top: 10px;
+    }
+
+    ul {
+      margin-left: 18px;
+      margin-top: 4px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .label {
+      font-weight: 600;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .tag {
+      font-size: 0.8rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    /* Print (PDF) styles */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .container {
+        box-shadow: none;
+        border-radius: 0;
+      }
+      .top-bar {
+        display: none; /* hide button when printing */
+      }
+    }
+
+    @media (max-width: 700px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .two-columns {
+        grid-template-columns: 1fr;
+      }
+      .photo-wrapper {
+        align-self: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="top-bar">
+      <button class="btn" onclick="window.print()">Download / Print as PDF</button>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="photo-wrapper">
+        <img
+          alt="Profile Photo - Manya B K"
+          src="data:image/jpeg;base64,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" />
+      </div>
+
+      <div class="info">
+        <div class="name">MANYA B K</div>
+        <div class="role">B.E. Computer Science Engineering Student</div>
+        <div class="contact">
+          <span>📞 7892563884</span>
+          <span>✉️ manya.bk2005@gmail.com</span><br>
+          <span>📍 Hassan, Karnataka</span><br>
+          <span>🔗 LinkedIn: Manya B K</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <section class="section">
+      <div class="section-title">Professional Summary</div>
+      <div class="section-divider"></div>
+      <div class="section-content">
+        Detail-oriented and motivated Computer Science Engineering student with strong foundational knowledge
+        in programming, backend development, and analytical problem-solving. Eager to contribute to
+        organizational growth while gaining hands-on experience in software development and modern technologies.
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <div class="two-columns">
+      <!-- LEFT COLUMN -->
+      <div>
+        <!-- EDUCATION -->
+        <section class="section">
+          <div class="section-title">Education</div>
+          <div class="section-divider"></div>
+          <div class="section-content">
+            <p class="label">Bachelor of Engineering (B.E.) – Computer Science</p>
+            <p>Malnad College of Engineering</p>
+            <p>2023 – 2027</p>
+            <p><span class="label">CGPA:</span> 7.5</p>
+          </div>
+        </section>
+
+        <!-- INTERNSHIP -->
+        <section class="section">
+          <div class="section-title">Internship Experience</div>
+          <div class="section-divider"></div>
+          <div class="section-content">
+            <p class="label">Node.js Backend Intern</p>
+            <ul>
+              <li>Worked on server-side logic and API development.</li>
+              <li>Improved understanding of asynchronous programming concepts.</li>
+              <li>Gained exposure to real-time backend operations and debugging.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section">
+          <div class="section-title">Projects</div>
+          <div class="section-divider"></div>
+          <div class="section-content">
+            <p class="label">To Be Added</p>
+            <ul>
+              <li>Project Title – Brief overview of the project.</li>
+              <li>Technologies Used – Example: Node.js, HTML, CSS, JavaScript, etc.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div>
+        <!-- TECH SKILLS -->
+        <section class="section">
+          <div class="section-title">Technical Skills</div>
+          <div class="section-divider"></div>
+          <div class="section-content">
+            <p><span class="label">Programming Languages:</span> Python</p>
+            <p><span class="label">Tools & Platforms:</span> VS Code</p>
+            <p><span class="label">Areas of Interest:</span> Backend Development</p>
+
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Backend</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- STRENGTHS -->
+        <section class="section">
+          <div class="section-title">Strengths</div>
+          <div class="section-divider"></div>
+          <div class="section-content">
+            <ul>
+              <li>Quick learner</li>
+              <li>Strong communication skills</li>
+              <li>Team collaboration</li>
+              <li>Problem-solving mindset</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- LANGUAGES -->
+        <section class="section">
+          <div class="section-title">Languages</div>
+          <div class="section-divider"></div>
+          <div class="section-content">
+            <ul>
+              <li>English</li>
+              <li>Kannada</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- PERSONAL DETAILS -->
+        <section class="section">
+          <div class="section-title">Personal Details</div>
+          <div class="section-divider"></div>
+          <div class="section-content">
+            <p><span class="label">Name:</span> Manya B K</p>
+            <p><span class="label">Location:</span> Hassan, Karnataka</p>
+            <p><span class="label">Email:</span> manya.bk2005@gmail.com</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
